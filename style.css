@@ -1,0 +1,173 @@
+/* Modern UI - CRUD Mahasiswa */
+/* Font & background */
+body {
+    margin: 0;
+    background: #eef1f7;
+    font-family: 'Poppins', sans-serif;
+}
+
+.wrapper {
+    width: 95%;
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+/* Card style */
+.card {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 6px 25px rgba(0,0,0,0.1);
+    animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(15px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* Text styles */
+.title {
+    font-size: 26px;
+    font-weight: 600;
+    color: #30336b;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.subtitle {
+    font-size: 18px;
+    margin-top: 20px;
+    color: #535c68;
+}
+
+/* Inputs */
+.input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #dfe4ea;
+    margin-bottom: 12px;
+    background: #f9fbff;
+    font-size: 14px;
+}
+
+.input:focus {
+    border-color: #6c5ce7;
+    outline: none;
+    background: #ffffff;
+}
+
+/* Buttons */
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: linear-gradient(135deg, #6c5ce7, #4b7bec);
+    border: none;
+    border-radius: 10px;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    margin-top: 8px;
+    transition: 0.2s;
+}
+
+.btn:hover {
+    opacity: 0.9;
+}
+
+.full {
+    margin-top: 16px;
+}
+
+.logout-btn {
+    padding: 8px 16px;
+    background: #ff4757;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.logout-btn:hover {
+    opacity: 0.8;
+}
+
+/* Layout */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+.left {
+    text-align: left;
+}
+
+.user-panel {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+/* Table */
+.table {
+    width: 100%;
+    margin-top: 15px;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.table th {
+    background: #6c5ce7;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+}
+
+.table td {
+    padding: 12px;
+    border-bottom: 1px solid #ecf0f1;
+    font-size: 14px;
+}
+
+.table tr:hover {
+    background: #f1f2f6;
+}
+
+.btn-warning {
+    background: #ffa502;
+    color: white;
+    border-radius: 8px;
+    padding: 6px 12px;
+    border: none;
+}
+
+.btn-danger {
+    background: #ff4757;
+    color: white;
+    border-radius: 8px;
+    padding: 6px 12px;
+    border: none;
+}
+
+/* Utilities */
+.hidden {
+    display: none;
+}
+
+.hint {
+    text-align: center;
+    margin-top: 10px;
+    color: #7f8fa6;
+    font-size: 13px;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}

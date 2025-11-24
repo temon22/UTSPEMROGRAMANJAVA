@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<title>CRUD Mahasiswa - Modern UI</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="style.css">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div class="wrapper">
+
+    <!-- LOGIN CARD -->
+    <div id="loginBox" class="card">
+        <h2 class="title">Login Admin</h2>
+
+        <input type="text" id="username" class="input" placeholder="Username">
+        <input type="password" id="password" class="input" placeholder="Password">
+
+        <button class="btn" onclick="login()">Login</button>
+
+        <p class="hint">Default login: <b>admin</b> / <b>12345</b></p>
+    </div>
+
+    <!-- CRUD CARD -->
+    <div id="crudBox" class="card hidden">
+
+        <div class="header">
+            <h2 class="title left">CRUD Mahasiswa</h2>
+            <div class="user-panel">
+                <span id="userLogged"></span>
+                <button class="logout-btn" onclick="logout()">Logout</button>
+            </div>
+        </div>
+
+        <h3 class="subtitle">Tambah / Edit Mahasiswa</h3>
+
+        <div class="form-grid">
+            <input type="hidden" id="editId">
+
+            <input type="text" id="nim" class="input" placeholder="NIM">
+            <input type="text" id="nama" class="input" placeholder="Nama">
+            <input type="text" id="prodi" class="input" placeholder="Prodi">
+            <input type="number" id="angkatan" class="input" placeholder="Angkatan">
+
+            <button class="btn full" onclick="saveData()">Simpan Data</button>
+        </div>
+
+        <h3 class="subtitle">Daftar Mahasiswa</h3>
+
+        <table class="table">
+            <thead>
+                <tr>
+                    <th>NIM</th>
+                    <th>Nama</th>
+                    <th>Prodi</th>
+                    <th>Angkatan</th>
+                    <th>Aksi</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+        </table>
+
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body> 
+</html>
